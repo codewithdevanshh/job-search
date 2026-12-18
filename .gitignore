@@ -121,3 +121,12 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Local job search data and scraped files
+naukri_api.json
+job_search_results/
+prepared_jobs.json
+search_results.json
+naukri_search.html
+chunk_9822.js
+srp_page.js

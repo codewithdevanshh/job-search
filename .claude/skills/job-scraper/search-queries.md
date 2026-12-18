@@ -14,7 +14,7 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
 - **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
+- **linkedin.com/jobs** - LinkedIn job listings (filter: India / Pune); also covered by the community `linkedin-search` CLI once installed
 - **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
 - **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
 
@@ -29,62 +29,77 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: AWS DevOps Engineer / Cloud Infrastructure
 
 These match your strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+AWS DevOps Engineer
+DevOps Engineer
+Cloud Infrastructure Engineer
+Site Reliability Engineer
+AWS Cloud Engineer
+CI/CD Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "AWS DevOps Engineer" India
+site:linkedin.com/jobs "DevOps Engineer" Pune
+site:linkedin.com/jobs "Site Reliability Engineer" India
+site:linkedin.com/jobs "CI/CD Engineer" India
+site:naukri.com "AWS DevOps Engineer" Pune
+site:naukri.com "DevOps Engineer" Gurgaon
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Cloud Engineering & DevOps Automation
 
 These match your domain expertise.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Cloud Engineer
+Cloud Infrastructure
+DevOps Automation
+Infrastructure as Code
+Terraform Engineer
+Kubernetes Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "Cloud Engineer" Pune OR Gurgaon OR "Delhi NCR"
+site:linkedin.com/jobs "Infrastructure as Code" India
+site:linkedin.com/jobs "Terraform Engineer" India
+site:naukri.com "Cloud Infrastructure" India
+site:naukri.com "DevOps Automation" Pune
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: SRE / Platform Engineering
 
 Adjacent roles you could pivot into.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Site Reliability Engineer
+Platform Engineer
+Cloud Operations Engineer
+DevOps Specialist
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "Site Reliability Engineer" AWS India
+site:linkedin.com/jobs "Platform Engineer" Pune
+site:naukri.com "SRE Engineer" India
+site:naukri.com "Cloud Operations" Gurgaon
 ```
 
 ### Priority 4: Broader Technical / Consulting
@@ -94,26 +109,31 @@ Wider net for general technical roles.
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
+AWS developer
 technical consultant
+cloud consultant
+system administrator
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "AWS developer" Pune
+site:linkedin.com/jobs "technical consultant" cloud India
+site:naukri.com "system administrator" AWS India
+site:naukri.com "cloud consultant" Gurgaon
 ```
 
 ## Location Filter
 
 When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+- Pune, Maharashtra, India
+- Gurgaon/Gurugram, Haryana, India
+- Greater Noida, Uttar Pradesh, India
+- Noida, Uttar Pradesh, India
+- Delhi/NCR, India
+- Remote worldwide (acceptable)
+- North India preferred
 
 ## Language Filter
 

@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Devansh Mishra
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Devansh Mishra, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,84 +16,79 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Devansh Mishra
+- **Location:** Pune District, Maharashtra, India (North India preferred; open to remote worldwide)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | Hindi | Fluent |
+  | English | Fluent |
+  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An undeclared language is a hard deal-breaker if a posting requires it; a declared language at a lower level than a posting wants is flagged for your own judgment, not auto-rejected. See 04-job-evaluation.md's Language Gate. -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed - Project Engineer at Wipro
+- **LinkedIn headline:** "Project Engineer @ Wipro | Cloud & DevOps Engineering | AWS | CI/CD | Python | Linux | Docker | Cloud Infrastructure | Production Environments"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+<!-- One entry per country you apply in, always naming the country, entries separated by "; ". "Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only. Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?", for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility Gate in 04-job-evaluation.md; /setup asks. -->
+- **Work authorization:** India: citizen, no sponsorship needed
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech in Computer Science** (2020-2024) - Chandigarh Engineering College
+  - Thesis: "Not specified"
+  - Topics: Operating Systems, Computer Networks, Database Management Systems, Data Structures and Algorithms, Software Engineering, Object-Oriented Programming
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Project Engineer** (Mar 2025 - Present) - **Wipro** (Pune District, Maharashtra, India)
+  - Work with live enterprise production environments and application workflows
+  - Execute SQL queries and database CRUD operations
+  - Analyse application logs using Splunk
+  - Monitor application health using AppDynamics
+  - Work with AWS services (EC2, S3)
+  - Participate in CI/CD pipeline activities
+  - Use Azure Repos for source code management
+  - Access remote servers using PuTTY, WinSCP
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** AWS (EC2, S3, IAM, VPC), Docker, Kubernetes, Terraform, CI/CD pipelines
+- **Secondary:** Azure Repos, Jenkins, Git/GitHub, Splunk, AppDynamics, Prometheus, Grafana
+- **Domain:** Cloud infrastructure, production environments, DevOps automation
+- **Software:** AWS, Docker, Kubernetes, Terraform, Azure Repos, Jenkins, Git/GitHub, PuTTY, WinSCP, Linux, SQL
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None listed
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Quick learner** - Picks up new cloud and DevOps tools rapidly in live production settings
+- **Production-focused problem solver** - Comfortable debugging and resolving issues in live enterprise environments
+- **Strengths:** Quick learner, production environment experience, cloud infrastructure knowledge, CI/CD pipeline understanding, problem-solving in live systems
+- **Growth areas:** Deepening Kubernetes expertise, advanced Terraform, system design, leadership
+- **Thrives in:** Live production environments, hybrid work settings, cloud infrastructure and DevOps teams
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- AWS DevOps Engineering and cloud infrastructure
+- CI/CD automation and SRE practices
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Cloud & DevOps: AWS-focused companies, cloud-native startups, enterprise IT teams
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+<!-- Hard constraints on job search. Language requirements are handled separately and automatically from your Languages table above - don't duplicate them here. -->
+- None specified
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

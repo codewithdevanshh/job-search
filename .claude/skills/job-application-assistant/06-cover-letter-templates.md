@@ -1,5 +1,9 @@
 ---
+<<<<<<< Updated upstream
 framework_version: 1.0.6
+=======
+framework_version: 1.0.0
+>>>>>>> Stashed changes
 ---
 
 # Cover Letter Templates and Tailoring Guide
@@ -11,6 +15,15 @@ Cover letters use a custom LaTeX document class (`cover.cls`) with Lato/Raleway 
 **Output file:** `cover_letters/cover_<company>_<role>.tex`
 **Compile with:** XeLaTeX (cover.cls requires fontspec)
 **Font directory:** `cover_letters/OpenFonts/fonts/`
+
+### Candidate Contact Details (Devansh Mishra)
+
+- **Name:** Devansh Mishra
+- **Email:** mdevansh0002@gmail.com
+- **Phone:** +91 6283905944
+- **LinkedIn:** https://devanshbuilds.vercel.app/en
+- **GitHub:** https://github.com/codewithdevanshh
+- **Location:** Pune District, Maharashtra, India
 
 ### Compile command
 
@@ -76,7 +89,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     TITLE NAME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\namesection{}{\Huge{[YOUR_NAME]}}{  \href{mailto:[YOUR_EMAIL]}{[YOUR_EMAIL]} | [YOUR_PHONE] |  \urlstyle{same}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}
+\namesection{}{\Huge{Devansh Mishra}}{  \href{mailto:mdevansh0002@gmail.com}{mdevansh0002@gmail.com} | +91 6283905944 |  \urlstyle{same}\href{https://devanshbuilds.vercel.app/en}{\nolinkurl{https://devanshbuilds.vercel.app/en}}
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -108,7 +121,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 % doubled break triggers "! LaTeX Error: There's no line here to end."
 \closing{Kind regards,}
 
-\signature{[YOUR_NAME]}
+\signature{Devansh Mishra}
 \end{flushright}
 \end{document}
 ```
